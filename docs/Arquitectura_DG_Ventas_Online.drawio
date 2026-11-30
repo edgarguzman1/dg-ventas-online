@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="Uz8GsMwW1QEtzRLYtX0e">
+    <mxGraphModel dx="858" dy="439" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="vQS6HD6EBW5HLtpaWyF8-3" edge="1" parent="1" source="vQS6HD6EBW5HLtpaWyF8-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vQS6HD6EBW5HLtpaWyF8-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vQS6HD6EBW5HLtpaWyF8-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;p&gt;&lt;strong&gt;Arquitectura del sistema web DG Ventas Online&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="50" width="300" x="240" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="vQS6HD6EBW5HLtpaWyF8-5" edge="1" parent="1" source="vQS6HD6EBW5HLtpaWyF8-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vQS6HD6EBW5HLtpaWyF8-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vQS6HD6EBW5HLtpaWyF8-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&lt;div&gt;Cliente&lt;/div&gt;&lt;div&gt;Navegador web&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="vQS6HD6EBW5HLtpaWyF8-7" edge="1" parent="1" source="vQS6HD6EBW5HLtpaWyF8-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vQS6HD6EBW5HLtpaWyF8-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vQS6HD6EBW5HLtpaWyF8-4" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="&lt;p&gt;&lt;strong&gt;Servidor de aplicaciones&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;GlassFish&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="vQS6HD6EBW5HLtpaWyF8-9" edge="1" parent="1" source="vQS6HD6EBW5HLtpaWyF8-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vQS6HD6EBW5HLtpaWyF8-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vQS6HD6EBW5HLtpaWyF8-6" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="Vista / JSP&amp;nbsp;&lt;div&gt;Catálogo, Login, Administración&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="vQS6HD6EBW5HLtpaWyF8-11" edge="1" parent="1" source="vQS6HD6EBW5HLtpaWyF8-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vQS6HD6EBW5HLtpaWyF8-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vQS6HD6EBW5HLtpaWyF8-8" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;" value="Controlador / Servlets / LoginServlet, ProductoServlet, CategoriaServlet" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="vQS6HD6EBW5HLtpaWyF8-13" edge="1" parent="1" source="vQS6HD6EBW5HLtpaWyF8-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vQS6HD6EBW5HLtpaWyF8-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vQS6HD6EBW5HLtpaWyF8-10" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="Modelo / Clases Java / Usuario, Producto, Categoria" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="vQS6HD6EBW5HLtpaWyF8-15" edge="1" parent="1" source="vQS6HD6EBW5HLtpaWyF8-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vQS6HD6EBW5HLtpaWyF8-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vQS6HD6EBW5HLtpaWyF8-12" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="Acceso a datos / DAO y JDBC" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="vQS6HD6EBW5HLtpaWyF8-14" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" value="Base de datos / MySQL / Usuarios, Categorías, Productos" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="940" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
