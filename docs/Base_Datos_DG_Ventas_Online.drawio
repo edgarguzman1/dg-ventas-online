@@ -1,0 +1,36 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="ubGLxa3LLLboP8HhdiOS" name="Página-1">
+    <mxGraphModel dx="1241" dy="635" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1xdst6SbwVwyPgSdPqnV-8" edge="1" parent="1" source="1xdst6SbwVwyPgSdPqnV-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="1xdst6SbwVwyPgSdPqnV-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1xdst6SbwVwyPgSdPqnV-9" edge="1" parent="1" source="1xdst6SbwVwyPgSdPqnV-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="1xdst6SbwVwyPgSdPqnV-2">
+          <mxGeometry relative="1" x="0.2825" as="geometry">
+            <mxPoint x="340" y="561.9276814288404" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1xdst6SbwVwyPgSdPqnV-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;categorias&lt;/div&gt;&lt;div&gt;--------------------&lt;/div&gt;&lt;div&gt;id_categoria (PK)&lt;/div&gt;&lt;div&gt;nombre&lt;/div&gt;&lt;div&gt;descripcion&lt;/div&gt;&lt;div&gt;activa&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="240" x="350" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="1xdst6SbwVwyPgSdPqnV-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;productos&lt;/div&gt;&lt;div&gt;--------------------&lt;/div&gt;&lt;div&gt;id_producto (PK)&lt;/div&gt;&lt;div&gt;nombre&lt;/div&gt;&lt;div&gt;descripcion&lt;/div&gt;&lt;div&gt;precio&lt;/div&gt;&lt;div&gt;imagen_url&lt;/div&gt;&lt;div&gt;disponible&lt;/div&gt;&lt;div&gt;id_categoria (FK)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="240" x="350" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="1xdst6SbwVwyPgSdPqnV-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;usuarios&lt;/div&gt;&lt;div&gt;--------------------&lt;/div&gt;&lt;div&gt;id_usuario (PK)&lt;/div&gt;&lt;div&gt;nombre&lt;/div&gt;&lt;div&gt;nombre_usuario&lt;/div&gt;&lt;div&gt;contrasena&lt;/div&gt;&lt;div&gt;correo&lt;/div&gt;&lt;div&gt;id_rol (FK)&lt;/div&gt;&lt;div&gt;activo&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="240" x="350" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="1xdst6SbwVwyPgSdPqnV-6" edge="1" parent="1" source="1xdst6SbwVwyPgSdPqnV-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="1xdst6SbwVwyPgSdPqnV-3">
+          <mxGeometry relative="1" x="-0.1226" as="geometry" />
+        </mxCell>
+        <mxCell id="1xdst6SbwVwyPgSdPqnV-7" edge="1" parent="1" source="1xdst6SbwVwyPgSdPqnV-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="1xdst6SbwVwyPgSdPqnV-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1xdst6SbwVwyPgSdPqnV-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;roles&lt;/div&gt;&lt;div&gt;--------------------&lt;/div&gt;&lt;div&gt;id_rol (PK)&lt;/div&gt;&lt;div&gt;nombre&lt;/div&gt;&lt;div&gt;descripcion&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="240" x="350" y="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
