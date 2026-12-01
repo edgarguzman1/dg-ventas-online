@@ -1,0 +1,13 @@
+language: java
+dist: jammy
+
+jdk:
+  - openjdk17
+
+script:
+  - mkdir -p build/ci
+  - curl -L https://repo.maven.apache.org/maven2/junit/junit/4.13.2/junit-4.13.2.jar -o build/ci/junit.jar
+  - curl -L https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar -o build/ci/hamcrest.jar
+  - mkdir -p build/ci/classes
+  - javac -d build/ci/classes -cp build/ci/junit.jar:build/ci/hamcrest.jar DGVentasOnline/src/java/modelo/Producto.java DGVentasOnline/test/ProductoTest.java
+  - java -cp build/ci/classes:build/ci/junit.jar:build/ci/hamcrest.jar org.junit.runner.JUnitCore ProductoTest
