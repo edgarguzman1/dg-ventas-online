@@ -1,0 +1,18 @@
+
+# Archivos generados por NetBeans
+**/build/
+**/dist/
+
+# Archivos compilados de Java
+**/*.class
+
+# Archivos temporales de NetBeans
+**/.netbeans_automatic_build
+**/.netbeans_update_resources
+**/nbproject/private/
+**/nbproject/genfiles.properties
+
+# Archivos temporales y del sistema
+**/*.log
+.DS_Store
+Thumbs.db
