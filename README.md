@@ -85,6 +85,30 @@ El diagrama de arquitectura se encuentra en la documentación del proyecto.
 - Navegador web actualizado.
 - Git para trabajar con el repositorio.
 
+### Requisitos de software
+
+Para instalar y ejecutar DG Ventas Online se requiere contar con las siguientes herramientas:
+
+| Herramienta | Versión |
+|---|---|
+| Java JDK | 26 |
+| NetBeans IDE | Compatible con Java 26 y proyectos web Jakarta EE |
+| GlassFish Server | 8 |
+| MySQL Server | 8.4.5 |
+| MySQL Connector/J | 26.10.0 |
+| JUnit | 4.13.2 |
+| Hamcrest | 1.3 |
+| Bootstrap | 5 |
+
+### Dependencias del proyecto
+
+Los archivos necesarios para la conexión con MySQL y las pruebas unitarias se encuentran dentro de la carpeta `DGVentasOnline/lib`:
+
+- `mysql-connector-j-26.10.0.jar`
+- `hamcrest-core-1.3.jar`
+
+El proyecto utiliza JSP, Servlets, Jakarta EE 11 y MySQL para el funcionamiento de la aplicación.
+
 ## 6. Instalación del ambiente de desarrollo
 
 Para instalar y ejecutar el proyecto localmente se deben seguir estos pasos:
