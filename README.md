@@ -23,7 +23,7 @@ DG Ventas Online es una aplicación web diseñada para facilitar la publicación
 
 El sistema cuenta con un catálogo digital donde los clientes pueden consultar los productos disponibles, visualizar sus características y contactar al negocio mediante Instagram para realizar sus compras.
 
-También dispone de un módulo administrativo para gestionar los productos, categorías y usuarios autorizados.
+También dispone de un módulo administrativo que permite gestionar los productos y las categorías, así como controlar el acceso de los usuarios autorizados.
 
 ## 2. Problema identificado
 
@@ -74,16 +74,6 @@ El diagrama de arquitectura se encuentra en la documentación del proyecto.
 | NetBeans | Entorno de desarrollo |
 | Git y GitHub | Control de versiones |
 | JUnit 4 | Pruebas unitarias |
-
-### Requisitos de software
-
-- Java JDK 17.
-- Apache NetBeans.
-- GlassFish 8.
-- MySQL Server.
-- MySQL Workbench (para administrar la base de datos).
-- Navegador web actualizado.
-- Git para trabajar con el repositorio.
 
 ### Requisitos de software
 
@@ -149,19 +139,25 @@ Para instalar y ejecutar el proyecto localmente se deben seguir los siguientes p
 
 ## 7. Configuración del proyecto
 
-La aplicación requiere configurar la conexión a la base de datos MySQL.
+La aplicación requiere configurar la conexión a la base de datos MySQL y verificar que el controlador JDBC esté disponible para su funcionamiento.
 
-Para ello se deben verificar los siguientes datos:
+### Conexión a la base de datos
 
-- Nombre de la base de datos.
-- Dirección del servidor MySQL.
-- Puerto de conexión.
-- Usuario de la base de datos.
-- Contraseña de acceso.
+La conexión con MySQL se configura en la clase `Conexion.java`, ubicada en el paquete `util`.
+
+Los parámetros utilizados en el ambiente de desarrollo son:
+
+- Servidor: `localhost`
+- Puerto: `3306`
+- Base de datos: `dg_ventas_online`
+- Usuario: `root`
+- Contraseña: `1234`
+
+Para ejecutar el proyecto en otro equipo, se deben modificar los valores de conexión en la clase `Conexion.java`, de acuerdo con el usuario, contraseña y configuración del servidor MySQL instalado.
 
 También se debe verificar que el controlador JDBC de MySQL esté disponible para la aplicación.
 
-Las credenciales deben configurarse de acuerdo con el ambiente donde se ejecute el proyecto. No se deben publicar contraseñas reales en el repositorio.
+No se recomienda publicar contraseñas reales en el repositorio.
 
 ### Configuración de imágenes
 
