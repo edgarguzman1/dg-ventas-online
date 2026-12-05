@@ -311,7 +311,7 @@ Para contribuir al proyecto se debe seguir este procedimiento:
 
 ## 12. Roadmap
 
-Para futuras versiones se consideran las siguientes mejoras:
+Para futuras versiones de DG Ventas Online se consideran las siguientes mejoras, con el objetivo de ampliar las funcionalidades del sistema y mejorar la experiencia de los usuarios:
 
 - Implementar un módulo completo para administrar usuarios.
 - Incorporar recuperación y cambio de contraseñas.
@@ -321,6 +321,8 @@ Para futuras versiones se consideran las siguientes mejoras:
 - Incorporar un módulo de pedidos y seguimiento de compras.
 - Evaluar la implementación de pagos en línea.
 - Mejorar las opciones de reportes administrativos.
+
+Estas mejoras podrán desarrollarse de acuerdo con las necesidades del negocio y las prioridades de futuras versiones del proyecto.
 
 ## Autor
 
