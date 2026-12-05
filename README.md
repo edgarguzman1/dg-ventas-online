@@ -1,28 +1,253 @@
 # DG Ventas Online
 
-## Descripción del proyecto
-
 Sistema web de catálogo digital para DG Ventas Online, un negocio dedicado a la venta de ropa.
 
-El objetivo es contar con un catálogo organizado que permita a los clientes consultar los productos disponibles y contactar al negocio por medio de Instagram para realizar sus compras.
+## Tabla de contenidos
 
-## Objetivo general
+1. [Descripción del proyecto](#1-descripción-del-proyecto)
+2. [Problema identificado](#2-problema-identificado)
+3. [Solución propuesta](#3-solución-propuesta)
+4. [Arquitectura](#4-arquitectura)
+5. [Tecnologías y requisitos](#5-tecnologías-y-requisitos)
+6. [Instalación del ambiente de desarrollo](#6-instalación-del-ambiente-de-desarrollo)
+7. [Configuración del proyecto](#7-configuración-del-proyecto)
+8. [Ejecución y pruebas](#8-ejecución-y-pruebas)
+9. [Manual de usuario](#9-manual-de-usuario)
+10. [Manual de administrador](#10-manual-de-administrador)
+11. [Guía de contribución](#11-guía-de-contribución)
+12. [Roadmap](#12-roadmap)
 
-Desarrollar una aplicación web que facilite la publicación y consulta de productos, así como la administración del catálogo y de los usuarios autorizados.
+## 1. Descripción del proyecto
 
-## Alcance
+DG Ventas Online es una aplicación web diseñada para facilitar la publicación y consulta de productos de un negocio dedicado a la venta de ropa.
 
-- Consultar productos disponibles.
+El sistema cuenta con un catálogo digital donde los clientes pueden consultar los productos disponibles, visualizar sus características y contactar al negocio mediante Instagram para realizar sus compras.
+
+También dispone de un módulo administrativo para gestionar los productos, categorías y usuarios autorizados.
+
+## 2. Problema identificado
+
+El negocio realiza la promoción de sus productos principalmente mediante WhatsApp e Instagram, sin contar con un catálogo digital centralizado.
+
+Esto dificulta mantener organizados los productos y ofrecer a los clientes un espacio donde puedan consultar fácilmente las prendas disponibles.
+
+## 3. Solución propuesta
+
+Se desarrolló una aplicación web que permite:
+
+- Mostrar un catálogo público de productos.
 - Organizar los productos por categorías.
-- Registrar y actualizar productos.
-- Administrar usuarios autorizados.
-- Contactar al negocio mediante Instagram.
+- Consultar fotografías, descripciones y precios.
+- Mostrar únicamente los productos disponibles.
+- Administrar productos y categorías.
+- Controlar el acceso de usuarios administrativos.
+- Facilitar el contacto con el negocio mediante Instagram.
 
-## Tecnologías propuestas
+## 4. Arquitectura
 
-- Java
-- JSP y Servlets
-- HTML y CSS
-- Bootstrap
-- MySQL
-- GlassFish
+La aplicación utiliza el patrón de arquitectura MVC (Modelo-Vista-Controlador).
+
+Sus principales componentes son:
+
+- **Modelo:** contiene las clases que representan la información del sistema, como productos, categorías y usuarios.
+- **Vista:** utiliza páginas JSP, HTML, CSS y Bootstrap para mostrar la información al usuario.
+- **Controlador:** utiliza Servlets para recibir las solicitudes, procesar las operaciones y comunicarse con el modelo.
+- **DAO:** contiene las operaciones necesarias para consultar y modificar la información almacenada en MySQL.
+- **Base de datos:** MySQL almacena los productos, categorías y usuarios.
+- **Servidor de aplicaciones:** GlassFish permite ejecutar la aplicación web.
+
+El diagrama de arquitectura se encuentra en la documentación del proyecto.
+
+## 5. Tecnologías y requisitos
+
+### Tecnologías utilizadas
+
+| Tecnología | Función |
+|---|---|
+| Java 17 | Lenguaje de programación |
+| JSP | Desarrollo de vistas |
+| Servlets | Procesamiento de solicitudes |
+| HTML y CSS | Estructura y diseño |
+| Bootstrap | Diseño adaptable |
+| MySQL | Base de datos |
+| GlassFish 8 | Servidor de aplicaciones |
+| NetBeans | Entorno de desarrollo |
+| Git y GitHub | Control de versiones |
+| JUnit 4 | Pruebas unitarias |
+
+### Requisitos de software
+
+- Java JDK 17.
+- Apache NetBeans.
+- GlassFish 8.
+- MySQL Server.
+- MySQL Workbench (para administrar la base de datos).
+- Navegador web actualizado.
+- Git para trabajar con el repositorio.
+
+## 6. Instalación del ambiente de desarrollo
+
+Para instalar y ejecutar el proyecto localmente se deben seguir estos pasos:
+
+1. Instalar Java JDK 17.
+2. Instalar Apache NetBeans.
+3. Instalar GlassFish y configurarlo en NetBeans.
+4. Instalar MySQL Server y MySQL Workbench.
+5. Clonar el repositorio de GitHub:
+
+```bash
+git clone https://github.com/edgarguzman1/dg-ventas-online.git
+```
+
+6. Abrir el proyecto `DGVentasOnline` desde NetBeans.
+7. Configurar la conexión con la base de datos MySQL.
+8. Seleccionar GlassFish como servidor de ejecución.
+9. Ejecutar el proyecto desde NetBeans.
+
+## 7. Configuración del proyecto
+
+La aplicación requiere configurar la conexión a la base de datos MySQL.
+
+Para ello se deben verificar los siguientes datos:
+
+- Nombre de la base de datos.
+- Dirección del servidor MySQL.
+- Puerto de conexión.
+- Usuario de la base de datos.
+- Contraseña de acceso.
+
+También se debe verificar que el controlador JDBC de MySQL esté disponible para la aplicación.
+
+Las credenciales deben configurarse de acuerdo con el ambiente donde se ejecute el proyecto. No se deben publicar contraseñas reales en el repositorio.
+
+## 8. Ejecución y pruebas
+
+### Ejecutar la aplicación
+
+1. Abrir el proyecto en NetBeans.
+2. Verificar la conexión con MySQL.
+3. Confirmar que GlassFish esté iniciado.
+4. Ejecutar el proyecto.
+5. Abrir la dirección local de la aplicación en el navegador.
+
+La aplicación se ejecuta localmente mediante el servidor GlassFish.
+
+### Ejecutar pruebas unitarias
+
+El proyecto incluye una prueba unitaria llamada `ProductoTest.java`, desarrollada con JUnit 4.
+
+Esta prueba verifica el funcionamiento de los métodos para asignar y consultar información de un producto.
+
+Para ejecutarla desde NetBeans:
+
+1. Abrir el proyecto.
+2. Localizar la carpeta Test Packages.
+3. Seleccionar `ProductoTest.java`.
+4. Ejecutar el archivo de prueba.
+5. Revisar los resultados obtenidos.
+
+La prueba se ejecutó correctamente en NetBeans, con una prueba realizada, cero errores y cero fallas.
+
+## 9. Manual de usuario
+
+El catálogo público permite a los clientes consultar los productos disponibles sin necesidad de iniciar sesión.
+
+### Funciones principales
+
+1. **Consultar catálogo:** ingresar a la página principal para visualizar los productos disponibles.
+2. **Consultar categorías:** seleccionar una categoría para localizar productos específicos.
+3. **Ver productos:** consultar la imagen, nombre, descripción y precio de cada producto.
+4. **Contactar al negocio:** utilizar el enlace de Instagram para comunicarse con DG Ventas Online y solicitar información o realizar una compra.
+
+## 10. Manual de administrador
+
+El módulo administrativo permite gestionar la información del catálogo.
+
+### Inicio de sesión
+
+1. Ingresar a la pantalla de acceso administrativo.
+2. Capturar el usuario y la contraseña.
+3. Presionar el botón para iniciar sesión.
+4. Si las credenciales son correctas, ingresar al área administrativa.
+
+### Administración de productos
+
+El administrador puede:
+
+- Registrar productos.
+- Modificar la información de los productos.
+- Agregar imágenes.
+- Asignar categorías.
+- Cambiar la disponibilidad de los productos.
+
+### Administración de categorías
+
+El módulo permite registrar y administrar las categorías utilizadas para organizar los productos.
+
+### Administración de usuarios
+
+El sistema contempla el acceso administrativo mediante usuarios autorizados y control de permisos según el tipo de usuario.
+
+## 11. Guía de contribución
+
+Para contribuir al proyecto se debe seguir este procedimiento:
+
+1. Clonar el repositorio:
+
+```bash
+git clone https://github.com/edgarguzman1/dg-ventas-online.git
+```
+
+2. Ingresar a la carpeta del repositorio:
+
+```bash
+cd dg-ventas-online
+```
+
+3. Cambiar a la rama de desarrollo:
+
+```bash
+git checkout develop
+```
+
+4. Crear una nueva rama para los cambios:
+
+```bash
+git checkout -b feature/nombre-de-la-mejora
+```
+
+5. Realizar los cambios necesarios en el código.
+6. Guardar los cambios mediante un commit:
+
+```bash
+git add .
+git commit -m "Descripción de los cambios realizados"
+```
+
+7. Publicar la rama:
+
+```bash
+git push origin feature/nombre-de-la-mejora
+```
+
+8. Crear un Pull Request hacia la rama `develop`.
+9. Esperar la revisión y aprobación antes de integrar los cambios.
+
+## 12. Roadmap
+
+Para futuras versiones se consideran las siguientes mejoras:
+
+- Implementar un módulo completo para administrar usuarios.
+- Incorporar recuperación y cambio de contraseñas.
+- Mejorar la experiencia de navegación del catálogo.
+- Agregar filtros de búsqueda de productos.
+- Implementar un carrito de compras.
+- Incorporar un módulo de pedidos y seguimiento de compras.
+- Evaluar la implementación de pagos en línea.
+- Mejorar las opciones de reportes administrativos.
+
+## Autor
+
+Proyecto desarrollado como parte del proyecto integrador académico **DGVentasOnline**.
+
+Repositorio: https://github.com/edgarguzman1/dg-ventas-online
