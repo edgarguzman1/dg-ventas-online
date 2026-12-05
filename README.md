@@ -220,6 +220,15 @@ El catálogo público permite a los clientes consultar los productos disponibles
 3. **Ver productos:** consultar la imagen, nombre, descripción y precio de cada producto.
 4. **Contactar al negocio:** utilizar el enlace de Instagram para comunicarse con DG Ventas Online y solicitar información o realizar una compra.
 
+### Uso del catálogo
+
+1. Abrir la aplicación desde el navegador.
+2. Explorar los productos que aparecen en la página principal.
+3. Seleccionar una categoría para filtrar los productos.
+4. Revisar la información y el precio de los productos disponibles.
+5. Utilizar el enlace de Instagram para contactar al negocio.
+
+
 ## 10. Manual de administrador
 
 El módulo administrativo permite gestionar la información del catálogo.
