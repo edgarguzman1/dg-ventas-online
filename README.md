@@ -248,6 +248,6 @@ Para futuras versiones se consideran las siguientes mejoras:
 
 ## Autor
 
-Proyecto desarrollado como parte del proyecto integrador académico **DGVentasOnline**.
+Proyecto desarrollado por Edgar Osvaldo Guzman Garcia **DGVentasOnline**.
 
 Repositorio: https://github.com/edgarguzman1/dg-ventas-online
