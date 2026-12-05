@@ -268,43 +268,45 @@ Para contribuir al proyecto se debe seguir este procedimiento:
 
 1. Clonar el repositorio:
 
-```bash
-git clone https://github.com/edgarguzman1/dg-ventas-online.git
-```
+   ```bash
+   git clone https://github.com/edgarguzman1/dg-ventas-online.git
+   ```
 
 2. Ingresar a la carpeta del repositorio:
 
-```bash
-cd dg-ventas-online
-```
+   ```bash
+   cd dg-ventas-online
+   ```
 
 3. Cambiar a la rama de desarrollo:
 
-```bash
-git checkout develop
-```
+   ```bash
+   git checkout develop
+   ```
 
 4. Crear una nueva rama para los cambios:
 
-```bash
-git checkout -b feature/nombre-de-la-mejora
-```
+   ```bash
+   git checkout -b feature/nombre-de-la-mejora
+   ```
 
 5. Realizar los cambios necesarios en el código.
+
 6. Guardar los cambios mediante un commit:
 
-```bash
-git add .
-git commit -m "Descripción de los cambios realizados"
-```
+   ```bash
+   git add .
+   git commit -m "Descripción de los cambios realizados"
+   ```
 
 7. Publicar la rama:
 
-```bash
-git push origin feature/nombre-de-la-mejora
-```
+   ```bash
+   git push origin feature/nombre-de-la-mejora
+   ```
 
 8. Crear un Pull Request hacia la rama `develop`.
+
 9. Esperar la revisión y aprobación antes de integrar los cambios.
 
 ## 12. Roadmap
