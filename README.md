@@ -111,28 +111,41 @@ El proyecto utiliza JSP, Servlets, Jakarta EE 11 y MySQL para el funcionamiento 
 
 ## 6. Instalación del ambiente de desarrollo
 
-Para instalar y ejecutar el proyecto localmente se deben seguir estos pasos:
+Para instalar y ejecutar el proyecto localmente se deben seguir los siguientes pasos:
 
-1. Instalar Java JDK 17.
-2. Instalar Apache NetBeans.
-3. Instalar GlassFish y configurarlo en NetBeans.
-4. Instalar MySQL Server y MySQL Workbench.
-5. Clonar el repositorio de GitHub:
+### Instalación de herramientas
 
-Preparación de la base de datos
-1. Abrir MySQL Workbench y conectarse al servidor MySQL.
-2. Abrir el archivo DGVentasOnline/database/dg_ventas_online.sql incluido en el repositorio.
-3. Ejecutar el script SQL para crear las tablas e insertar los datos iniciales.
-4. Verificar que se haya creado la base de datos dg_ventas_online con las tablas categorias, productos, roles y usuarios.
+1. Instalar Java JDK 26. El proyecto está configurado para utilizar compatibilidad de compilación con Java 17.
+2. Instalar Apache NetBeans IDE.
+3. Instalar GlassFish Server 8 y configurarlo en NetBeans.
+4. Instalar MySQL Server 8.4.5.
+5. Instalar MySQL Workbench para administrar la base de datos.
 
-```bash
-git clone https://github.com/edgarguzman1/dg-ventas-online.git
-```
+### Descarga del proyecto
 
-6. Abrir el proyecto `DGVentasOnline` desde NetBeans.
-7. Configurar la conexión con la base de datos MySQL.
-8. Seleccionar GlassFish como servidor de ejecución.
-9. Ejecutar el proyecto desde NetBeans.
+6. Clonar el repositorio de GitHub mediante el siguiente comando:
+
+   ```bash
+   git clone https://github.com/edgarguzman1/dg-ventas-online.git
+   ```
+
+7. Abrir NetBeans y seleccionar la opción File → Open Project.
+8. Localizar y abrir la carpeta `DGVentasOnline`.
+9. Verificar que las bibliotecas del proyecto estén disponibles en la carpeta `lib`.
+
+### Preparación de la base de datos
+
+10. Abrir MySQL Workbench y conectarse al servidor MySQL.
+11. Abrir el archivo `DGVentasOnline/database/dg_ventas_online.sql` incluido en el repositorio.
+12. Ejecutar el script SQL para crear las tablas e insertar los datos iniciales.
+13. Verificar que se haya creado la base de datos `dg_ventas_online` con las tablas `categorias`, `productos`, `roles` y `usuarios`.
+
+### Configuración y ejecución
+
+14. Configurar la conexión con la base de datos MySQL en el proyecto.
+15. Verificar que GlassFish Server 8 esté registrado y seleccionado como servidor de ejecución.
+16. Ejecutar el proyecto desde NetBeans.
+17. Abrir la aplicación en el navegador y comprobar que el catálogo de productos se muestre correctamente.
 
 ## 7. Configuración del proyecto
 
