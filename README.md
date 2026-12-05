@@ -163,6 +163,24 @@ También se debe verificar que el controlador JDBC de MySQL esté disponible par
 
 Las credenciales deben configurarse de acuerdo con el ambiente donde se ejecute el proyecto. No se deben publicar contraseñas reales en el repositorio.
 
+### Configuración de imágenes
+
+Las imágenes de los productos se almacenan en una carpeta externa llamada `uploads`, ubicada fuera del directorio de despliegue de la aplicación.
+
+El sistema obtiene automáticamente la carpeta del usuario de Windows y utiliza la siguiente estructura:
+
+`C:\Users\NombreDeUsuario\DGVentasOnline\uploads`
+
+Por ejemplo, en el equipo de desarrollo se utiliza:
+
+`C:\Users\edgar\DGVentasOnline\uploads`
+
+Para ejecutar el proyecto en otro equipo, se debe crear la carpeta `DGVentasOnline` dentro del directorio del usuario de Windows y, dentro de ella, la carpeta `uploads`.
+
+No es necesario modificar la ruta en el código, ya que se obtiene automáticamente mediante `System.getProperty("user.home")`.
+
+La base de datos almacena el nombre del archivo de imagen de cada producto.
+
 ## 8. Ejecución y pruebas
 
 ### Ejecutar la aplicación
