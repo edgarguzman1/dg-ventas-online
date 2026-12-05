@@ -231,32 +231,36 @@ El catálogo público permite a los clientes consultar los productos disponibles
 
 ## 10. Manual de administrador
 
-El módulo administrativo permite gestionar la información del catálogo.
+El módulo administrativo permite gestionar la información del catálogo de DG Ventas Online. Para acceder a estas funciones es necesario iniciar sesión con una cuenta autorizada.
 
 ### Inicio de sesión
 
 1. Ingresar a la pantalla de acceso administrativo.
 2. Capturar el usuario y la contraseña.
 3. Presionar el botón para iniciar sesión.
-4. Si las credenciales son correctas, ingresar al área administrativa.
+4. Si las credenciales son correctas, ingresar al panel administrativo.
 
 ### Administración de productos
 
-El administrador puede:
+El administrador puede realizar las siguientes acciones:
 
-- Registrar productos.
+- Registrar nuevos productos.
 - Modificar la información de los productos.
-- Agregar imágenes.
-- Asignar categorías.
+- Agregar o cambiar imágenes.
+- Asignar productos a una categoría.
 - Cambiar la disponibilidad de los productos.
 
 ### Administración de categorías
 
-El módulo permite registrar y administrar las categorías utilizadas para organizar los productos.
+El módulo permite:
 
-### Administración de usuarios
+- Registrar nuevas categorías.
+- Modificar las categorías existentes.
+- Organizar los productos de acuerdo con su categoría.
 
-El sistema contempla el acceso administrativo mediante usuarios autorizados y control de permisos según el tipo de usuario.
+### Cierre de sesión
+
+El administrador puede cerrar su sesión para salir del panel administrativo y evitar accesos no autorizados.
 
 ## 11. Guía de contribución
 
