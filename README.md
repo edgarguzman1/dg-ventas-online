@@ -95,6 +95,12 @@ Para instalar y ejecutar el proyecto localmente se deben seguir estos pasos:
 4. Instalar MySQL Server y MySQL Workbench.
 5. Clonar el repositorio de GitHub:
 
+Preparación de la base de datos
+1. Abrir MySQL Workbench y conectarse al servidor MySQL.
+2. Abrir el archivo DGVentasOnline/database/dg_ventas_online.sql incluido en el repositorio.
+3. Ejecutar el script SQL para crear las tablas e insertar los datos iniciales.
+4. Verificar que se haya creado la base de datos dg_ventas_online con las tablas categorias, productos, roles y usuarios.
+
 ```bash
 git clone https://github.com/edgarguzman1/dg-ventas-online.git
 ```
